@@ -33,6 +33,7 @@ Curated list of machine-readable security feeds, vulnerability databases, adviso
 | GitLab Advisory Database | `aggregator` | Open source ecosystems | HTML, advisory pages, source repo-backed data | https://advisories.gitlab.com/ |
 | Packagist Security Advisory Feed | `aggregator` | PHP / Composer | API/JSON, HTML; downstream of GHADB via GitHub Security Advisories and also aggregates FriendsOfPHP; represented in OSV (Packagist ecosystem) | https://packagist.org/security-advisories/ |
 | Sonatype OSS Index | `aggregator` | Open source ecosystems | API, HTML | https://ossindex.sonatype.org/ |
+| FlawDB | `aggregator` | CVEs and open source package vulnerabilities | JSON API, RSS, Atom, JSON Feed, MCP; deduplicates CVE, NVD, GHADB and OSV records with CISA KEV and EPSS enrichment; downstream of CVE, NVD, GHADB and OSV | UI: https://flawdb.com/, API: https://flawdb.com/agents |
 | CISA Known Exploited Vulnerabilities (KEV) | `official` | Known exploited CVEs | HTML catalog, raw data repo (JSON/CSV) | Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog, data: https://github.com/cisagov/kev-data |
 
 ## Language ecosystems
